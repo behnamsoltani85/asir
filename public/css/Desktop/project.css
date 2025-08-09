@@ -1,0 +1,459 @@
+@media screen and (min-width: 0) {
+  project {
+    width: 90%;
+    height: 1400px;
+    background-color: var(--boxs);
+    grid-area: project;
+    margin-top: 50px;
+    justify-self: center;
+    border-radius: 15px;
+    .tit3 {
+      width: 100%;
+      height: 10%;
+      /* background-color: aqua; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      h1 {
+        color: var(--main-color);
+        font-size: 40px;
+      }
+    }
+    .pro {
+      width: 100%;
+      height: 90%;
+      /* background-color: blueviolet; */
+      display: flex;
+      flex-flow: column wrap;
+      justify-content: space-around;
+      align-items: center;
+      .beat {
+        width: 400px;
+        height: 400px;
+        background-color: var(--body);
+        /* background-color: blue; */
+        border-radius: 15px;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items: center;
+
+        .image3 {
+          width: 300px;
+          height: 300px;
+          margin: 10px auto;
+          /* background-color: brown; */
+          position: relative;
+          overflow: hidden;
+
+          img {
+            width: 300px;
+            height: 300px;
+            border-radius: 15px;
+          }
+          .lis {
+            width: inherit;
+            height: inherit;
+            background-color: rgba(184, 135, 11, 0.7);
+            border-radius: 15px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            transition: 300ms;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a {
+              width: fit-content;
+              height: fit-content;
+              color: var(--boxs);
+              font-size: 20px;
+              font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+              font-weight: bold;
+              text-decoration: none;
+              text-transform: capitalize;
+              transition: 300ms;
+              &:hover {
+                color: #2b2b2b;
+                text-shadow: 5px 5px 25px black;
+              }
+            }
+          }
+          &:hover .lis {
+            top: 0;
+            left: 0;
+          }
+        }
+        .lab {
+          width: fit-content;
+          height: fit-content;
+          margin-left: auto;
+          margin-right: auto;
+          margin-top: 5px;
+          p {
+            color: whitesmoke;
+            font-size: 17px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: capitalize;
+          }
+        }
+      }
+      .cover1 {
+        width: 400px;
+        height: 400px;
+        background-color: var(--body);
+        border-radius: 15px;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items: center;
+        .image3 {
+          width: 300px;
+          height: 300px;
+          margin: 10px auto;
+          position: relative;
+          overflow: hidden;
+          img {
+            width: 300px;
+            height: 300px;
+            border-radius: 15px;
+          }
+          .lis {
+            width: inherit;
+            height: inherit;
+            background-color: rgba(184, 135, 11, 0.7);
+            border-radius: 15px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            transition: 300ms;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a {
+              width: fit-content;
+              height: fit-content;
+              color: var(--boxs);
+              font-size: 20px;
+              font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+              font-weight: bold;
+              text-decoration: none;
+              text-transform: capitalize;
+              transition: 300ms;
+              &:hover {
+                color: #2b2b2b;
+                text-shadow: 5px 5px 25px black;
+              }
+            }
+          }
+          &:hover .lis {
+            top: 0;
+            left: 0;
+          }
+        }
+        .lab {
+          width: fit-content;
+          height: fit-content;
+          margin-left: auto;
+          margin-right: auto;
+          margin-top: 10px;
+          p {
+            color: whitesmoke;
+            font-size: 17px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: capitalize;
+          }
+        }
+      }
+      .cover2 {
+        width: 400px;
+        height: 400px;
+        background-color: var(--body);
+        border-radius: 15px;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items: center;
+        .image3 {
+          width: 300px;
+          height: 300px;
+          margin: 10px auto;
+          position: relative;
+          overflow: hidden;
+          img {
+            width: 300px;
+            height: 300px;
+            border-radius: 15px;
+          }
+          .lis {
+            width: inherit;
+            height: inherit;
+            background-color: rgba(184, 135, 11, 0.7);
+            border-radius: 15px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            transition: 300ms;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a {
+              width: fit-content;
+              height: fit-content;
+              color: var(--boxs);
+              font-size: 20px;
+              font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+              font-weight: bold;
+              text-decoration: none;
+              text-transform: capitalize;
+              transition: 300ms;
+              &:hover {
+                color: #2b2b2b;
+                text-shadow: 5px 5px 25px black;
+              }
+            }
+          }
+          &:hover .lis {
+            top: 0;
+            left: 0;
+          }
+        }
+        .lab {
+          width: fit-content;
+          height: fit-content;
+          margin-left: auto;
+          margin-right: auto;
+          margin-top: 10px;
+          p {
+            color: whitesmoke;
+            font-size: 17px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: capitalize;
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (min-width: 1000px) {
+  project {
+    width: 90%;
+    height: 500px;
+    background-color: var(--boxs);
+    grid-area: project;
+    margin-top: 50px;
+    justify-self: center;
+    border-radius: 15px;
+    .tit3 {
+      width: 100%;
+      height: 20%;
+      /* background-color: aqua; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      h1 {
+        color: var(--main-color);
+        font-size: 40px;
+      }
+    }
+    .pro {
+      width: 100%;
+      height: 80%;
+      /* background-color: blueviolet; */
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: space-around;
+      .beat {
+        width: 450px;
+        height: 360px;
+        background-color: var(--body);
+        border-radius: 15px;
+
+        .image3 {
+          width: 300px;
+          height: 300px;
+          margin: 10px auto;
+          position: relative;
+          overflow: hidden;
+          img {
+            width: 300px;
+            height: 300px;
+            border-radius: 15px;
+          }
+          .lis {
+            width: inherit;
+            height: inherit;
+            background-color: rgba(184, 135, 11, 0.7);
+            border-radius: 15px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            transition: 300ms;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a {
+              width: fit-content;
+              height: fit-content;
+              color: var(--boxs);
+              font-size: 20px;
+              font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+              font-weight: bold;
+              text-decoration: none;
+              text-transform: capitalize;
+              transition: 300ms;
+              &:hover {
+                color: #2b2b2b;
+                text-shadow: 5px 5px 25px black;
+              }
+            }
+          }
+          &:hover .lis {
+            top: 0;
+            left: 0;
+          }
+        }
+        .lab {
+          width: fit-content;
+          height: fit-content;
+          margin-left: auto;
+          margin-right: auto;
+          margin-top: 5px;
+          p {
+            color: whitesmoke;
+            font-size: 17px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: capitalize;
+          }
+        }
+      }
+      .cover1 {
+        width: 450px;
+        height: 360px;
+        background-color: var(--body);
+        border-radius: 15px;
+
+        .image3 {
+          width: 300px;
+          height: 300px;
+          margin: 10px auto;
+          position: relative;
+          overflow: hidden;
+          img {
+            width: 300px;
+            height: 300px;
+            border-radius: 15px;
+          }
+          .lis {
+            width: inherit;
+            height: inherit;
+            background-color: rgba(184, 135, 11, 0.664);
+            border-radius: 15px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            transition: 300ms;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a {
+              width: fit-content;
+              height: fit-content;
+              color: var(--boxs);
+              font-size: 20px;
+              font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+              font-weight: bold;
+              text-decoration: none;
+              text-transform: capitalize;
+              transition: 300ms;
+              &:hover {
+                color: #2b2b2b;
+                text-shadow: 5px 5px 25px black;
+              }
+            }
+          }
+          &:hover .lis {
+            top: 0;
+            left: 0;
+          }
+        }
+        .lab {
+          width: fit-content;
+          height: fit-content;
+          margin-left: auto;
+          margin-right: auto;
+          margin-top: 10px;
+          p {
+            color: whitesmoke;
+            font-size: 17px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: capitalize;
+          }
+        }
+      }
+      .cover2 {
+        width: 450px;
+        height: 360px;
+        background-color: var(--body);
+        border-radius: 15px;
+        .image3 {
+          width: 300px;
+          height: 300px;
+          margin: 10px auto;
+          position: relative;
+          overflow: hidden;
+          img {
+            width: 300px;
+            border-radius: 15px;
+          }
+          .lis {
+            width: inherit;
+            height: inherit;
+            background-color: rgba(184, 135, 11, 0.664);
+            border-radius: 15px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            transition: 300ms;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a {
+              width: fit-content;
+              height: fit-content;
+              color: var(--boxs);
+              font-size: 20px;
+              font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+              font-weight: bold;
+              text-decoration: none;
+              text-transform: capitalize;
+              transition: 300ms;
+              &:hover {
+                color: #2b2b2b;
+                text-shadow: 5px 5px 25px black;
+              }
+            }
+          }
+          &:hover .lis {
+            top: 0;
+            left: 0;
+          }
+        }
+        .lab {
+          width: fit-content;
+          height: fit-content;
+          margin-left: auto;
+          margin-right: auto;
+          margin-top: 10px;
+
+          p {
+            color: whitesmoke;
+            font-size: 17px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: capitalize;
+          }
+        }
+      }
+    }
+  }
+}

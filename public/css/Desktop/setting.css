@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --main-color: darkgoldenrod;
+  --body: #171717;
+  --boxs: #000;
+}
+/* body {
+  background-color: var(--body);
+  display: grid;
+  grid-template-areas:
+    "header header header header"
+    "about about aside aside"
+    "box-1 box-1 box-1 box-1"
+    "project project project project"
+    "footer footer footer footer";
+} */
+@media screen and (min-width: 0px) {
+  .contaner {
+    background-color: var(--body);
+    display: grid;
+    grid-template-areas:
+      "header"
+      "about"
+      "aside"
+      "box-1"
+      "project"
+      "footer";
+  }
+}
+@media screen and (min-width: 1000px) {
+  .contaner {
+    background-color: var(--body);
+    display: grid;
+    grid-template-areas:
+      "header header header header"
+      "about about aside aside"
+      "box-1 box-1 box-1 box-1"
+      "project project project project"
+      "footer footer footer footer";
+  }
+}
+
+@font-face {
+  font-family: versa;
+  src: url("../../../font/versa.otf");
+}
+@font-face {
+  font-family: vancouver;
+  src: url("../../../font/Vancouver-Gothic.otf");
+}
